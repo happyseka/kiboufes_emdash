@@ -1,0 +1,6 @@
+import type { APIRoute } from "astro";
+import html from "../legacy/vol4.html?raw";
+import { legacyPage } from "../legacy/serve";
+
+// The vol4 LP is the whole site: served at the top page.
+export const GET: APIRoute = () => legacyPage(html);

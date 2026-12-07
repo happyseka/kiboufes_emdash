@@ -1,0 +1,2 @@
+/wp-content/*
+  Cache-Control: public, max-age=2592000
